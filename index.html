@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Antalya'nın en popüler turistik noktalarını modern ve etkileşimli bir deneyimle keşfedin.">
+  <meta name="theme-color" content="#F9F8F6">
+  <title>Antalya'nın En Popüler 5 Turistik Noktası</title>
+  <link rel="preconnect" href="https://commons.wikimedia.org">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" id="loader" aria-label="Sayfa yükleniyor">
+    <div class="loader-mark" aria-hidden="true">
+      <span class="loader-sun"></span>
+      <span class="loader-wave"></span>
+      <span class="loader-wave loader-wave-alt"></span>
+    </div>
+    <p>Antalya açılıyor</p>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-shell" aria-label="Ana menü">
+      <a class="brand" href="#hero" aria-label="Antalya ana sayfa">
+        <span class="brand-mark">A</span>
+        <span>Antalya Rehberi</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#attractions">Rotalar</a>
+        <a href="#stats">Sayılarla</a>
+        <a href="#gallery">Galeri</a>
+        <a href="#faq">Sorular</a>
+        <a class="nav-cta" href="#contact">Planla</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero" aria-label="Antalya tanıtımı">
+      <div class="hero-media" id="heroMedia" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="section-kicker reveal">Akdeniz'in zarif kıyısı</p>
+        <h1 class="reveal">Antalya'nın En Popüler 5 Turistik Noktası</h1>
+        <p class="hero-subtitle reveal">Antalya'nın eşsiz güzelliklerini keşfetmeye hazır olun.</p>
+        <a class="primary-button reveal" href="#attractions">
+          <span>Keşfetmeye Başla</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+      <a class="scroll-cue" href="#attractions" aria-label="Rotalar bölümüne geç">
+        <span></span>
+      </a>
+    </section>
+
+    <section class="section intro-band" aria-label="Antalya özeti">
+      <div class="section-inner intro-grid">
+        <div class="intro-copy reveal">
+          <p class="section-kicker">Kısa kaçamak, uzun etki</p>
+          <h2>Şehir, deniz, tarih ve doğa aynı rotada buluşuyor.</h2>
+        </div>
+        <p class="intro-text reveal">
+          Kaleiçi'nin taş sokaklarından Düden'in serin sesine, Konyaaltı'nın geniş ufkundan Aspendos'un akustiğine kadar bu seçki; hafta sonu kaçamağı, aile tatili ve kültür gezisi için dengeli bir Antalya planı sunar.
+        </p>
+      </div>
+    </section>
+
+    <section class="section attractions-section" id="attractions">
+      <div class="section-inner">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Öne çıkan duraklar</p>
+          <h2>Antalya'da mutlaka görülmesi gereken 5 nokta</h2>
+        </div>
+
+        <div class="attraction-grid">
+          <article class="attraction-card reveal">
+            <div class="card-image-wrap">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hadrian%27s_Gate.jpg" alt="Kaleiçi Hadrian Kapısı" loading="lazy">
+            </div>
+            <div class="card-content">
+              <span class="card-index">01</span>
+              <h3>Kaleiçi</h3>
+              <p>Antalya'nın tarihi dokusunu yansıtan büyüleyici eski şehir bölgesi.</p>
+              <ul>
+                <li>Roma, Bizans, Selçuklu ve Osmanlı izlerini aynı yürüyüşte hissettirir.</li>
+                <li>Akşam saatlerinde yat limanı ve taş sokaklar fotoğraf için çok idealdir.</li>
+              </ul>
+              <a class="text-button" href="#contact">Detayları İncele</a>
+            </div>
+          </article>
+
+          <article class="attraction-card reveal">
+            <div class="card-image-wrap">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lower_Duden_Falls.jpg" alt="Düden Şelalesi'nin denize döküldüğü kıyı" loading="lazy">
+            </div>
+            <div class="card-content">
+              <span class="card-index">02</span>
+              <h3>Düden Şelalesi</h3>
+              <p>Doğanın huzur veren sesiyle büyüleyen eşsiz bir şelale.</p>
+              <ul>
+                <li>Aşağı Düden, falezlerden Akdeniz'e dökülen etkileyici manzarasıyla bilinir.</li>
+                <li>Serin hava ve seyir noktaları yaz günlerinde ferah bir mola sağlar.</li>
+              </ul>
+              <a class="text-button" href="#contact">Detayları İncele</a>
+            </div>
+          </article>
+
+          <article class="attraction-card reveal">
+            <div class="card-image-wrap">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/TR.AL.Antalya%20Konyaalt%C4%B1-Beach%2088.jpg" alt="Konyaaltı Plajı ve deniz manzarası" loading="lazy">
+            </div>
+            <div class="card-content">
+              <span class="card-index">03</span>
+              <h3>Konyaaltı Plajı</h3>
+              <p>Antalya'nın en popüler sahillerinden biri.</p>
+              <ul>
+                <li>Şehir merkezine yakın konumuyla deniz molasını kolaylaştırır.</li>
+                <li>Geniş sahil hattı, yürüyüş ve gün batımı için güçlü bir seçenektir.</li>
+              </ul>
+              <a class="text-button" href="#contact">Detayları İncele</a>
+            </div>
+          </article>
+
+          <article class="attraction-card reveal">
+            <div class="card-image-wrap">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Roman_theater_in_Aspendos.jpg" alt="Aspendos Antik Tiyatrosu oturma basamakları" loading="lazy">
+            </div>
+            <div class="card-content">
+              <span class="card-index">04</span>
+              <h3>Aspendos Antik Tiyatrosu</h3>
+              <p>Dünyanın en iyi korunmuş antik tiyatrolarından biri.</p>
+              <ul>
+                <li>Akustiği ve sahne yapısıyla antik mimarinin etkileyici örneklerindendir.</li>
+                <li>Kültür rotasına Perge ve Side gibi yakın duraklar eklenebilir.</li>
+              </ul>
+              <a class="text-button" href="#contact">Detayları İncele</a>
+            </div>
+          </article>
+
+          <article class="attraction-card reveal">
+            <div class="card-image-wrap">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/%C3%87%C4%B1ral%C4%B1_Beach_seen_from_Olympos.jpg" alt="Olympos yönünden Çıralı Plajı manzarası" loading="lazy">
+            </div>
+            <div class="card-content">
+              <span class="card-index">05</span>
+              <h3>Olympos ve Çıralı</h3>
+              <p>Tarih ve doğanın iç içe geçtiği benzersiz bir bölge.</p>
+              <ul>
+                <li>Antik kalıntılar, sahil ve yeşil doku aynı gün içinde keşfedilebilir.</li>
+                <li>Sakin atmosfer arayanlar için şehir temposundan zarif bir kaçıştır.</li>
+              </ul>
+              <a class="text-button" href="#contact">Detayları İncele</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-section" id="stats" aria-label="Antalya istatistikleri">
+      <div class="section-inner stats-grid">
+        <div class="stat-card reveal">
+          <strong class="counter" data-target="16" data-suffix="+">0</strong>
+          <span>milyon yıllık ziyaretçi potansiyeli</span>
+        </div>
+        <div class="stat-card reveal">
+          <strong class="counter" data-target="640" data-suffix=" km">0</strong>
+          <span>kıyı şeridi boyunca keşif</span>
+        </div>
+        <div class="stat-card reveal">
+          <strong class="counter" data-target="300" data-suffix="+">0</strong>
+          <span>ortalama güneşli gün</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-inner">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Fotoğraf notları</p>
+          <h2>Antalya'nın renkleri, dokuları ve ışığı</h2>
+        </div>
+
+        <div class="gallery-grid" aria-label="Antalya fotoğraf galerisi">
+          <button class="gallery-item tall reveal" type="button" data-caption="Kaleiçi'nin tarihi kapıları" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Hadrian%27s_Gate.jpg">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hadrian%27s_Gate.jpg" alt="Kaleiçi tarihi kapı görünümü" loading="lazy">
+          </button>
+          <button class="gallery-item reveal" type="button" data-caption="Düden'in Akdeniz'e dökülen sesi" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Lower_Duden_Falls.jpg">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lower_Duden_Falls.jpg" alt="Düden Şelalesi kıyı görünümü" loading="lazy">
+          </button>
+          <button class="gallery-item wide reveal" type="button" data-caption="Konyaaltı'nda geniş sahil ritmi" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/TR.AL.Antalya%20Konyaalt%C4%B1-Beach%2088.jpg">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/TR.AL.Antalya%20Konyaalt%C4%B1-Beach%2088.jpg" alt="Konyaaltı Plajı sahil hattı" loading="lazy">
+          </button>
+          <button class="gallery-item reveal" type="button" data-caption="Aspendos'ta taşın akustiği" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Roman_theater_in_Aspendos.jpg">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Roman_theater_in_Aspendos.jpg" alt="Aspendos Antik Tiyatrosu" loading="lazy">
+          </button>
+          <button class="gallery-item tall reveal" type="button" data-caption="Çıralı'da sakin Akdeniz ufku" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/%C3%87%C4%B1ral%C4%B1_Beach_seen_from_Olympos.jpg">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/%C3%87%C4%B1ral%C4%B1_Beach_seen_from_Olympos.jpg" alt="Çıralı Plajı ve Olympos manzarası" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials-section" aria-label="Ziyaretçi yorumları">
+      <div class="section-inner testimonial-layout">
+        <div class="testimonial-copy reveal">
+          <p class="section-kicker">Yerel yorumlar</p>
+          <h2>Antalya'yı gezenlerin aklında kalanlar</h2>
+        </div>
+
+        <div class="testimonial-slider reveal" id="testimonialSlider">
+          <div class="testimonial-track" id="testimonialTrack">
+            <article class="testimonial-card">
+              <p>"Kaleiçi'nde sabah kahvesiyle başlayıp akşam Konyaaltı'nda gün batımını izlemek tek güne sığan küçük bir tatil gibiydi."</p>
+              <strong>Elif A.</strong>
+              <span>İzmir'den hafta sonu gezisi</span>
+            </article>
+            <article class="testimonial-card">
+              <p>"Aspendos'un içinde konuşurken sesin nasıl yayıldığını duymak çocuklar için de bizim için de unutulmaz oldu."</p>
+              <strong>Burak K.</strong>
+              <span>Ankara'dan aile rotası</span>
+            </article>
+            <article class="testimonial-card">
+              <p>"Düden Şelalesi'nin serinliği ve Çıralı'nın sakinliği aynı tatilde iki farklı ruh hali sundu."</p>
+              <strong>Seda Y.</strong>
+              <span>İstanbul'dan doğa molası</span>
+            </article>
+          </div>
+          <div class="slider-dots" id="sliderDots" aria-label="Yorum seçimi"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq">
+      <div class="section-inner faq-layout">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Sık sorulanlar</p>
+          <h2>Antalya planını kolaylaştıran yanıtlar</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button type="button" aria-expanded="true">
+              Antalya'yı gezmek için en iyi dönem hangisi?
+              <span aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel">
+              <p>İlkbahar ve sonbahar ayları daha ılıman hava, rahat yürüyüş ve sakin gezi temposu için çok uygundur. Yaz aylarında deniz keyfi öne çıkar.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" aria-expanded="false">
+              Bu beş rota kaç günde gezilebilir?
+              <span aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel">
+              <p>Rahat bir tempo için 3 gün idealdir. Kaleiçi, Düden ve Konyaaltı şehir içinde; Aspendos ile Olympos-Çıralı için ayrı gün ayırmak daha keyiflidir.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" aria-expanded="false">
+              Araç kiralamak gerekir mi?
+              <span aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel">
+              <p>Şehir içindeki duraklarda toplu taşıma ve taksi seçenekleri bulunur. Aspendos, Olympos ve Çıralı için araç kiralamak zamanı daha verimli kullanmanızı sağlar.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" aria-expanded="false">
+              Aileler için uygun bir rota mı?
+              <span aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel">
+              <p>Evet. Kısa yürüyüşler, sahil molaları ve kültürel duraklar birlikte planlandığında çocuklu aileler için dengeli bir tatil akışı oluşur.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-inner contact-layout">
+        <div class="contact-copy reveal">
+          <p class="section-kicker">Kendi rotanı kur</p>
+          <h2>Antalya kaçamağını zarif bir plana dönüştür.</h2>
+          <p>Gitmek istediğiniz tarihleri, gezi tarzınızı ve merak ettiğiniz durakları yazın; size ilham verecek örnek bir akış hazırlayalım.</p>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <label for="fullName">Ad Soyad</label>
+          <input id="fullName" name="fullName" type="text" autocomplete="name" required>
+
+          <label for="email">E-posta</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+
+          <label for="message">Mesaj</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button class="primary-button form-button" type="submit">
+            <span>Mesajı Gönder</span>
+            <span aria-hidden="true">→</span>
+          </button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-inner footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#hero" aria-label="Antalya ana sayfa">
+          <span class="brand-mark">A</span>
+          <span>Antalya Rehberi</span>
+        </a>
+        <p>© 2026 Tüm Hakları Saklıdır. Onur Arda Özcan.</p>
+      </div>
+
+      <div class="footer-links" aria-label="Sosyal bağlantılar">
+        <a href="https://www.instagram.com/" aria-label="Instagram bağlantısı">Instagram</a>
+        <a href="https://www.facebook.com/" aria-label="Facebook bağlantısı">Facebook</a>
+        <a href="https://www.youtube.com/" aria-label="YouTube bağlantısı">YouTube</a>
+      </div>
+
+      <div class="image-credits">
+        <span>Görsel kaynakları:</span>
+        <a href="https://commons.wikimedia.org/wiki/File:Hadrian%27s_Gate.jpg">Kaleiçi</a>
+        <a href="https://commons.wikimedia.org/wiki/File:Lower_Duden_Falls.jpg">Düden</a>
+        <a href="https://commons.wikimedia.org/wiki/Category:Konyaalt%C4%B1_Beach">Konyaaltı</a>
+        <a href="https://commons.wikimedia.org/wiki/File:Roman_theater_in_Aspendos.jpg">Aspendos</a>
+        <a href="https://commons.wikimedia.org/wiki/File:%C3%87%C4%B1ral%C4%B1_Beach_seen_from_Olympos.jpg">Çıralı</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Fotoğraf önizleme" hidden>
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Fotoğrafı kapat">×</button>
+    <figure>
+      <img id="lightboxImage" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Yukarı çık">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
